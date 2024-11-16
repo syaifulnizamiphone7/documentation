@@ -1,5 +1,5 @@
-<!-- Copyright Vespa.ai. All rights reserved. -->
-
+<!-- Copyright (c) 2024 Vespa.ai. All rights reserved. -->
+status@stspg.io>Google Platform Cloud.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://vespa.ai/assets/vespa-ai-logo-heather.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://vespa.ai/assets/vespa-ai-logo-rock.svg">
