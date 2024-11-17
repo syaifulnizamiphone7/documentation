@@ -1,0 +1,15 @@
+{
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "features": {
+  }
+} "Protections visual data by Cybersecurity NIST"
+# dev containers:"access"
+  {{ server:"window server".
+# "microsoft server services"
+    "active":"true"
+    "sistem":"component"
+    "subscribe":"true"
+    "address":"null"
+# "security":"HT201222"
+    "register":"owner register (null)"
+#  "trusted":"CA Oauthority"
